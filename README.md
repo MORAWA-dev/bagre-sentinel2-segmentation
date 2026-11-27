@@ -14,7 +14,7 @@ Both models scored 0% water IoU. The test split contained 519 water-labeled pixe
 
 A reproducible minimum project for five-class semantic segmentation of Sentinel-2 imagery around Bagré, Burkina Faso. The main result is an honest comparison between U-Net and a per-pixel Random Forest on a spatially held-out test region.
 
-**Current repository status:** implementation scaffold, not a completed experiment. No performance claim is valid until the GeoTIFF exports, training runs, and evaluation artifacts exist.
+**Repository status:** The implementation is shared here, with results from the reported Colab benchmark above. Reproduction requires the original input exports and a new training run.
 
 ## What this project demonstrates
 
